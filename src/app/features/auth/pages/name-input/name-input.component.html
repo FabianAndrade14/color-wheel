@@ -1,0 +1,11 @@
+<div class="center">
+  <app-card title="Ruleta de Colores">
+    <form (ngSubmit)="start()">
+      <label for="name">Ingresa tu nombre</label>
+      <input id="name" name="name" [(ngModel)]="name" required placeholder="Tu nombre" />
+      <div class="actions">
+        <app-button>Comenzar</app-button>
+      </div>
+    </form>
+  </app-card>
+</div>

@@ -1,0 +1,7 @@
+<app-card title="Historial de giros">
+  <ul class="list">
+    <li *ngFor="let s of spins$ | async">
+      <strong>{{ s.name }}</strong> — {{ s.color }} · <small>{{ s.createdAt | date:'short' }}</small>
+    </li>
+  </ul>
+</app-card>
